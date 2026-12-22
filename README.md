@@ -19,6 +19,7 @@ Istražio sam kako organizacije u stvarnom vremenu prilagođavaju marketing aktu
 - **Metode:** dubinski intervjui, kvalitativna analiza, pregled literature, usporedba slučajeva
 - **Rad:** samostalan, obranjen u rujnu 2026.
 - **Mentorica:** izv. prof. dr. sc. Iva Gregurec
+- **Dokumenti:** [završni rad (PDF)](zavrsni-rad/Lucijan%20Raspovi%C4%87%2C%20Izazovi%20i%20prednosti%20primjene%20real-time%20marketinga%2C%20zavr%C5%A1ni%20rad.pdf)
 
 ### Segmentacija kupaca u R-u
 
