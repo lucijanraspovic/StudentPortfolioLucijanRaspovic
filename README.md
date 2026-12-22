@@ -27,7 +27,7 @@ Od 522.769 zapisa o prodaji do tri jasna segmenta kupaca. Podatke smo očistili,
 
 - **Alati:** R, k-means, hijerarhijsko grupiranje, vizualizacija podataka
 - **Rad:** timski, 2026.
-- **Dokumenti:** [izvještaj s kodom i grafovima](https://htmlpreview.github.io/?https://github.com/lucijanraspovic/StudentPortfolioLucijanRaspovic/blob/main/UPA_projekt_0201.html)
+- **Dokumenti:** [izvještaj s kodom i grafovima](https://htmlpreview.github.io/?https://github.com/lucijanraspovic/StudentPortfolioLucijanRaspovic/blob/main/01-segmentacija-kupaca/Izvjestaj-segmentacija-kupaca.html)
 
 ### Digitalna transformacija poduzeća Biotechnicon
 
@@ -35,7 +35,7 @@ Analiza stvarnog poduzeća i prijedlog novih digitalnih usluga i procesa. Prijed
 
 - **Alati:** Design Thinking, BPMN, Business Model Canvas, AHP, Excel
 - **Rad:** timski, 2026.
-- **Dokumenti:** [projektna dokumentacija (PDF)](tim05_Biotechnicon.pdf) · [AHP model (Excel)](tim05_Biotechnicon_AHP.xlsx?raw=true)
+- **Dokumenti:** [projektna dokumentacija (PDF)](02-digitalna-transformacija-biotechnicon/Projektna-dokumentacija.pdf) · [AHP model (Excel)](02-digitalna-transformacija-biotechnicon/AHP-model.xlsx?raw=true)
 
 ### Optimizacija procesa certifikacije
 
@@ -43,7 +43,7 @@ Snimili smo postojeći proces certifikacije proizvoda (AS IS), predložili pobol
 
 - **Alati:** modeliranje i simulacija procesa, WebSphere, analiza troškova
 - **Rad:** timski, 2024.
-- **Dokumenti:** [projektna dokumentacija (Word)](S4TIM10%20%281%29.docx?raw=true)
+- **Dokumenti:** [projektna dokumentacija (Word)](03-optimizacija-procesa-certifikacije/Projektna-dokumentacija.docx?raw=true)
 
 ### Digitalni marketinški plan za Laundromat
 
@@ -51,7 +51,7 @@ Cjelovit plan za uslugu pranja rublja s dostavom u Varaždinu: analiza tržišta
 
 - **Alati:** SWOT, BCG matrica, plan medija, KPI-jevi, budžetiranje
 - **Rad:** timski, 2026.
-- **Dokumenti:** [marketinški plan (Word)](Laundromat_TimMAGLA.docx?raw=true)
+- **Dokumenti:** [marketinški plan (Word)](04-digitalni-marketinski-plan/Marketinski-plan-Laundromat.docx?raw=true)
 
 ### Strategija sigurnosnog kopiranja
 
@@ -65,11 +65,11 @@ Sustav sigurnosnog kopiranja za zamišljenu malu tvrtku, izveden na tri virtualn
 
 | Projekt | Sadržaj | Dokumenti |
 |---|---|---|
-| **Informacijski sustav za Biotechnicon** (timski) | Analiza poslovanja, BPMN i ERA model te aplikacija u Oracle APEX-u s formama, izvještajima i grafikonima | [PDF](PISfaza2_Perkovic%CC%81_Premar_Raspovic%CC%81.pdf) |
-| **SmartLiving** (samostalno) | Specifikacija zahtjeva prema IEEE 830 i dizajn softvera za upravljanje recikliranjem (UML) | [Zahtjevi](pi%20projekt/1.%20Analiza%20i%20specifikacija%20zahtjeva%20%C2%B7%20foivz-pi2024-zadace-lraspovic22%20Wiki.pdf) · [Dizajn](pi%20projekt/2.%20Specifikacija%20dizajna%20programskog%20proizvoda%20SmartLiving%20%C2%B7%20foivz-pi2024-zadace.pdf) |
-| **Upravljanje znanjem u državnoj upravi** (timski) | Istraživački rad; moj dio obuhvaća specifičnosti i procese upravljanja znanjem | [Word](UPRAVLJANJE%20ZNANJEM%20U%20DRZ%CC%8CAVNOJ%20UPRAVI.docx?raw=true) |
-| **Digitalno poduzetništvo** (samostalno) | Seminarski rad s primjerima iz Hrvatske i svijeta | [Word](Raspovic%CC%81%2C%20Informatic%CC%8Cko%20poduzetnis%CC%8Ctvo%20seminar.docx?raw=true) · [Prezentacija](Raspovic%CC%81%2C%20Informatic%CC%8Cko%20poduzetnis%CC%8Ctvo%20Seminar.pptx?raw=true) |
-| **Simetrične i antisimetrične matrice** (timski) | Matematički projekt s Python skriptama i animacijama u Blenderu | [PDF](mmi%20projekt/Simetric%CC%8Cne%20i%20antisimetric%CC%8Cne%20matrice.pdf) · [Kod](mmi%20projekt/Simetric%CC%8Cne%20i%20antisimetric%CC%8Cne%20matrice) |
+| **Informacijski sustav za Biotechnicon** (timski) | Analiza poslovanja, BPMN i ERA model te aplikacija u Oracle APEX-u s formama, izvještajima i grafikonima | [PDF](05-informacijski-sustav-biotechnicon/Projektna-dokumentacija.pdf) |
+| **SmartLiving** (samostalno) | Specifikacija zahtjeva prema IEEE 830 i dizajn softvera za upravljanje recikliranjem (UML) | [Zahtjevi](06-smartliving/1-Specifikacija-zahtjeva.pdf) · [Dizajn](06-smartliving/2-Specifikacija-dizajna.pdf) |
+| **Upravljanje znanjem u državnoj upravi** (timski) | Istraživački rad; moj dio obuhvaća specifičnosti i procese upravljanja znanjem | [Word](07-upravljanje-znanjem/Seminarski-rad.docx?raw=true) |
+| **Digitalno poduzetništvo** (samostalno) | Seminarski rad s primjerima iz Hrvatske i svijeta | [Word](08-digitalno-poduzetnistvo/Seminarski-rad.docx?raw=true) · [Prezentacija](08-digitalno-poduzetnistvo/Prezentacija.pptx?raw=true) |
+| **Simetrične i antisimetrične matrice** (timski) | Matematički projekt s Python skriptama i animacijama u Blenderu | [PDF](09-matrice-python/Projektna-dokumentacija.pdf) · [Kod](09-matrice-python/Kod-i-animacije) |
 
 ## Vještine i alati
 
