@@ -12,6 +12,14 @@ Iz rada u prodaji donosim komunikacijske vještine i iskustvo u radu s ljudima, 
 
 ## Izdvojeni projekti
 
+### Završni rad: Izazovi i prednosti primjene real-time marketinga
+
+Istražio sam kako organizacije u stvarnom vremenu prilagođavaju marketing aktualnim događajima i što odlučuje o uspjehu takvih objava. Uz pregled literature i usporedbu primjera Netflixa i Burger Kinga, proveo sam dubinske intervjue s pet marketinških stručnjaka iz agencija te prehrambenog, financijskog i telekomunikacijskog sektora. Glavni zaključak: sama brzina nije dovoljna. Važnije je poznavati publiku, pogoditi ton brenda i prepoznati kada je bolje ne reagirati.
+
+- **Metode:** dubinski intervjui, kvalitativna analiza, pregled literature, usporedba slučajeva
+- **Rad:** samostalan, obranjen u rujnu 2026.
+- **Mentorica:** izv. prof. dr. sc. Iva Gregurec
+
 ### Segmentacija kupaca u R-u
 
 Od 522.769 zapisa o prodaji do tri jasna segmenta kupaca. Podatke smo očistili, izračunali pokazatelje za svakog kupca i grupirali ih dvjema metodama (k-means i Ward), koje su dale slične rezultate. Najvrjedniji segment u prosjeku troši više od 12 puta više od najslabijeg.
@@ -77,7 +85,7 @@ Sustav sigurnosnog kopiranja za zamišljenu malu tvrtku, izveden na tri virtualn
 **Fakultet organizacije i informatike, Sveučilište u Zagrebu**
 
 - Diplomski studij Organizacija poslovnih sustava (u tijeku)
-- Prijediplomski studij Informacijski i poslovni sustavi, modul Analiza i dizajn poslovnih sustava (završen)
+- Prijediplomski studij Informacijski i poslovni sustavi, modul Analiza i dizajn poslovnih sustava (završen); završni rad obranjen u rujnu 2026.
 
 ## English summary
 
